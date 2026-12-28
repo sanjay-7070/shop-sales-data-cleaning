@@ -1,0 +1,126 @@
+sale_id,date,product,category,price,quantity,payment_method
+1,2026-10-01,Sugar 1kg,Grocery,45,6,Cash
+2,2026-10-01,milk 500ml,Dairy,25,2,Cash
+3,2026-10-01,  CURD 500G ,Dairy,35,6,Cash
+4,2026-10-01,toor dal 1kg,Grocery,130,3,UPI 
+5,2026-10-01,Biscuits,Snacks,,2,Cash
+6,01/10/2026,Curd 500g,Dairy,35,,UPI
+6,01/10/2026,Curd 500g,Dairy,35,,UPI
+7,2026-10-02,Eggs (dozen),Dairy,84,2,UPI
+8,2026-10-02,  TEA POWDER 250G ,Beverages,100,5,Cash
+9,2026-10-02,Tea Powder 250g,Beverages,100,6,UPI
+10,2026-10-02,Milk 500ml,Dairy,25,5,Cash
+11,03/10/2026,Chips,Snacks,20,4,Cash 
+12,2026-10-03,Milk 500ml,Dairy,25,5,UPI
+13,2026-10-04,Eggs (dozen),Dairy,84,5,UPI
+14,05/10/2026,Tea Powder 250g,Beverages,100,1,UPI
+15,2026-10-05,  TOOR DAL 1KG ,Grocery,130,4,Cash
+16,2026-10-05,Sugar 1kg,Grocery,45,5,UPI
+17,2026-10-06,Toor Dal 1kg,Grocery,130,6, CARD
+18,2026-10-07,Curd 500g,Dairy,35,1,Cash
+19,2026-10-07,Biscuits,Snacks,10,5,Cash
+20,2026-10-07,Toor Dal 1kg,Grocery,130,6,Cash
+21,2026-10-08,  tea powder 250g ,Beverages,100,3,Cash
+22,2026-10-08,Tea Powder 250g,Beverages,100,3,Cash
+23,2026-10-08,  toor dal 1kg ,Grocery,130,6,UPI 
+24,2026-10-10,biscuits,Snacks,10,4,Cash
+25,11/10/2026,Curd 500g,Dairy,35,1,UPI
+26,11/10/2026,Curd 500g,Dairy,35,6,Cash
+27,2026-10-11,  bath soap ,Household,,5,Cash
+28,14/10/2026,  EGGS (DOZEN) ,Dairy,84,6,UPI
+29,14/10/2026,Milk 500ml,Dairy,25,,card
+30,14/10/2026,Rice 1kg,Grocery,60,3,UPI
+31,2026-10-15,Chips,Snacks,20,2,upi
+32,2026-10-15,Sunflower Oil 1L,Grocery,150,6,UPI
+33,16/10/2026,Salt 1kg,Grocery,20,2,UPI
+34,2026-10-16,rice 1kg,Grocery,60,,Cash
+35,2026-10-16,Sugar 1kg,Grocery,45,2,Cash
+36,2026-10-16,  CHIPS ,Snacks,20,6,Cash
+37,2026-10-18,Sugar 1kg,Grocery,45,2,card
+38,2026-10-19,Eggs (dozen),Dairy,84,2,Card
+39,2026-10-20,Sunflower Oil 1L,Grocery,150,6,UPI
+40,2026-10-20,  BATH SOAP ,Household,35,3,UPI
+41,2026-10-20,Salt 1kg,Grocery,20,4,Cash
+42,20/10/2026,Salt 1kg,Grocery,20,4,Cash
+43,2026-10-21,Tea Powder 250g,Beverages,100,4,Cash
+44,2026-10-22,Curd 500g,Dairy,Rs. 35,4,Cash
+45,2026-10-23,Milk 500ml,Dairy,25,3,UPI
+46,23/10/2026,eggs (dozen),Dairy,84,5,card
+47,2026-10-23,  SUNFLOWER OIL 1L ,Grocery,150,3,upi
+48,2026-10-24,  SUNFLOWER OIL 1L ,Grocery,150,3,Cash
+49,2026-10-25,toor dal 1kg,Grocery,130,,UPI
+50,2026-10-25,  BISCUITS ,Snacks,10,6,Card
+51,2026-10-26,Sugar 1kg,Grocery,45,2,Cash
+52,2026-10-26,Chips,Snacks,20,2,cash
+53,28/10/2026,bath soap,Household,35,4,UPI
+54,2026-10-28,Eggs (dozen),Dairy,84,5,UPI
+55,28/10/2026,Bath Soap,Household,35,6,card
+56,2026-10-29,Bath Soap,Household,35,,Cash
+57,2026-10-29,  BISCUITS ,Snacks,Rs. 10,4,Cash
+58,2026-10-29,Curd 500g,Dairy,35,6,UPI 
+59,2026-10-30,Salt 1kg,Grocery,,4,Cash
+60,2026-10-31,  BISCUITS ,Snacks,10,2,UPI
+61,2026-10-31,Rice 1kg,Grocery,60,3,Cash
+62,2026-10-31,  BISCUITS ,Snacks,10,,Cash
+63,2026-11-01,Curd 500g,Dairy,35,,Cash
+64,2026-11-01,  RICE 1KG ,Grocery,60,4,Cash
+65,01/11/2026,milk 500ml,Dairy,25,6,UPI
+66,2026-11-01,Salt 1kg,Grocery,20,6,card
+67,2026-11-02,Sugar 1kg,Grocery,45,6,UPI
+68,02/11/2026,Chips,Snacks,20,1,Cash
+69,04/11/2026,  milk 500ml ,Dairy,,4,UPI
+70,2026-11-05,Toor Dal 1kg,Grocery,130,1, CARD
+71,2026-11-05,Salt 1kg,Grocery,20,2,UPI
+72,2026-11-05,Rice 1kg,Grocery,60,5,UPI 
+73,2026-11-07,Sunflower Oil 1L,Grocery,150,2,UPI
+74,2026-11-07,Curd 500g,Dairy,35,1, CARD
+75,2026-11-08,Curd 500g,Dairy,35,4,UPI 
+76,2026-11-08,Milk 500ml,Dairy,Rs. 25,5,Card
+77,2026-11-08,Bath Soap,Household,35,5,UPI 
+78,08/11/2026,  bath soap ,Household,35,3,Card
+79,2026-11-09,  eggs (dozen) ,Dairy,84,4,UPI
+80,2026-11-09,Curd 500g,Dairy,35,6,UPI
+81,09/11/2026,Tea Powder 250g,Beverages,100,6,UPI
+82,11/11/2026,Eggs (dozen),Dairy,84,2,Cash
+83,2026-11-11,  sugar 1kg ,Grocery,45,1,UPI
+84,2026-11-11,Salt 1kg,Grocery,20,5,Cash
+85,2026-11-11,Toor Dal 1kg,Grocery,130,2,UPI
+86,2026-11-11,Biscuits,Snacks,10,6,Cash 
+87,2026-11-12,  TOOR DAL 1KG ,Grocery,130,6,Cash
+88,2026-11-12,  CURD 500G ,Dairy,35,1,Cash
+89,12/11/2026,Salt 1kg,Grocery,20,4,Card
+90,2026-11-12,  RICE 1KG ,Grocery,60,4,UPI
+91,2026-11-12,  SUNFLOWER OIL 1L ,Grocery,150,1,Cash
+92,2026-11-13,Milk 500ml,Dairy,25,2,Cash
+93,2026-11-13,Salt 1kg,Grocery,20,3,Cash
+94,13/11/2026,Milk 500ml,Dairy,25,3,UPI
+95,2026-11-13,Curd 500g,Dairy,35,2,Cash 
+96,2026-11-13,rice 1kg,Grocery,60,6,UPI
+96,2026-11-13,rice 1kg,Grocery,60,6,UPI
+97,2026-11-14,tea powder 250g,Beverages,100,3,upi
+98,2026-11-15,Chips,Snacks,20,4,UPI
+99,2026-11-15,Rice 1kg,Grocery,60,3,Cash 
+100,2026-11-17,  RICE 1KG ,Grocery,60,2,cash
+101,2026-11-17,Sugar 1kg,Grocery,45,1,UPI
+102,2026-11-18,Salt 1kg,Grocery,Rs. 20,2,UPI
+102,2026-11-18,Salt 1kg,Grocery,Rs. 20,2,UPI
+103,2026-11-18,Biscuits,Snacks,Rs. 10,2,Cash
+104,2026-11-20,  TEA POWDER 250G ,Beverages,100,4,Cash
+104,2026-11-20,  TEA POWDER 250G ,Beverages,100,4,Cash
+105,2026-11-20,Curd 500g,Dairy,35,5,UPI
+106,21/11/2026,Eggs (dozen),Dairy,Rs. 84,,UPI
+107,2026-11-21,Biscuits,Snacks,10,4,Card
+108,2026-11-21,Tea Powder 250g,Beverages,100,5,Card
+109,2026-11-22,  MILK 500ML ,Dairy,25,2,Cash
+110,2026-11-22,Chips,Snacks,,4,UPI
+111,22/11/2026,  CURD 500G ,Dairy,35,2,Cash
+112,2026-11-23,Sunflower Oil 1L,Grocery,150,1,card
+112,2026-11-23,Sunflower Oil 1L,Grocery,150,1,card
+113,2026-11-24,toor dal 1kg,Grocery,130,6,UPI
+114,2026-11-24,Curd 500g,Dairy,35,2,UPI
+115,2026-11-24,Eggs (dozen),Dairy,84,3,Cash
+116,2026-11-25,Bath Soap,Household,35,1,UPI 
+117,26/11/2026,curd 500g,Dairy,35,6,Cash
+118,28/11/2026,  EGGS (DOZEN) ,Dairy,84,4,Cash
+119,2026-11-29,Sunflower Oil 1L,Grocery,150,2,Cash
+120,2026-11-29,  bath soap ,Household,35,3,Cash
